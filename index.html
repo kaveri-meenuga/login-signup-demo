@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login &amp; Sign Up Demo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- 1. LOGIN PAGE -->
+  <section id="loginPage" class="page">
+    <main class="card">
+      <div class="logo" aria-hidden="true">✦</div>
+      <h1>Welcome back</h1>
+      <p class="subtitle">Log in to continue</p>
+
+      <form id="loginForm" novalidate>
+        <label for="loginEmail">Email</label>
+        <input id="loginEmail" type="email" placeholder="you@example.com" autocomplete="email" />
+
+        <label for="loginPassword">Password</label>
+        <input id="loginPassword" type="password" placeholder="Enter your password" autocomplete="current-password" />
+
+        <p id="loginMessage" class="message" role="alert"></p>
+        <button class="btn" type="submit">Login</button>
+      </form>
+
+      <p class="switch">Don't have an account? <a href="#" id="goSignUp">Sign Up</a></p>
+    </main>
+  </section>
+
+  <!-- 2. SIGN UP PAGE -->
+  <section id="signupPage" class="page" hidden>
+    <main class="card">
+      <div class="logo" aria-hidden="true">✿</div>
+      <h1>Create account</h1>
+      <p class="subtitle">It only takes a minute</p>
+
+      <form id="signupForm" novalidate>
+        <label for="signupName">Name</label>
+        <input id="signupName" type="text" placeholder="Your name" autocomplete="name" />
+
+        <label for="signupEmail">Email</label>
+        <input id="signupEmail" type="email" placeholder="you@example.com" autocomplete="email" />
+
+        <label for="signupPassword">Password</label>
+        <input id="signupPassword" type="password" placeholder="Create a password" autocomplete="new-password" />
+
+        <label for="confirmPassword">Confirm Password</label>
+        <input id="confirmPassword" type="password" placeholder="Repeat your password" autocomplete="new-password" />
+
+        <p id="signupMessage" class="message" role="alert"></p>
+        <button class="btn" type="submit">Create Account</button>
+      </form>
+
+      <p class="switch">Already have an account? <a href="#" id="goLogin">Login</a></p>
+    </main>
+  </section>
+
+  <!-- 3. WELCOME PAGE (minimal) -->
+  <section id="welcomePage" class="page welcome" hidden>
+    <button id="logoutBtn" class="logout" type="button">Logout</button>
+    <h1 id="welcomeText">Welcome, Kaveri!</h1>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
